@@ -84,6 +84,9 @@ The main goal of this project was to practice:
 - Rendering dynamic content
 - Structuring React applications properly
 
+## Live Demo
+https://react-essential-blond.vercel.app
+
 ## Author
 
 Giorgi Tsertsvadze
